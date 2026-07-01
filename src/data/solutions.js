@@ -1,0 +1,48 @@
+export const solutions = [
+  {
+    id: 'web-development',
+    title: 'Web Development',
+    description: 'Professional web solutions tailored to your business needs, from simple landing pages to complex web applications.',
+    icon: 'Globe',
+    color: 'from-blue-500 to-cyan-500',
+    features: [
+      'Business Websites',
+      'Corporate Websites',
+      'Landing Pages',
+      'Portfolio Websites',
+      'CMS Development',
+      'Custom Web Applications',
+    ],
+  },
+  {
+    id: 'ecommerce',
+    title: 'E-Commerce Solutions',
+    description: 'Complete online store solutions with everything you need to sell products and manage your business online.',
+    icon: 'ShoppingCart',
+    color: 'from-purple-500 to-pink-500',
+    features: [
+      'Online Stores',
+      'Payment Gateway Integration',
+      'Inventory Management',
+      'Order Management',
+      'Admin Dashboard',
+      'GST Invoice',
+      'Customer Login',
+    ],
+  },
+  {
+    id: 'app-development',
+    title: 'App Development',
+    description: 'Native and cross-platform mobile applications that deliver exceptional user experiences on any device.',
+    icon: 'Smartphone',
+    color: 'from-indigo-500 to-purple-500',
+    features: [
+      'Android Apps',
+      'iOS Apps',
+      'React Native Apps',
+      'Enterprise Apps',
+      'GPS Tracking Apps',
+      'Business Apps',
+    ],
+  },
+]
