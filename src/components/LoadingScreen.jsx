@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion'
+import kIcon from '../assets/kavex-k-icon.png'
 
 export default function LoadingScreen() {
   return (
@@ -12,9 +13,13 @@ export default function LoadingScreen() {
         <motion.div
           animate={{ rotate: 360 }}
           transition={{ duration: 1.5, repeat: Infinity, ease: 'linear' }}
-          className="w-16 h-16 mx-auto mb-6 rounded-2xl gradient-bg flex items-center justify-center"
+          className="w-20 h-20 sm:w-24 sm:h-24 mx-auto mb-6 flex items-center justify-center"
         >
-          <span className="text-2xl font-bold text-white">K</span>
+          <img
+            src={kIcon}
+            alt="Kavex"
+            className="w-full h-full object-contain dark:brightness-0 dark:invert"
+          />
         </motion.div>
         <motion.div
           initial={{ opacity: 0 }}
